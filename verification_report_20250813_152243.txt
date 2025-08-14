@@ -1,0 +1,57 @@
+=== ОТЧЕТ О ПРОВЕРКЕ PUMP.FUN PLUGIN ===
+Время проверки: Wed Aug 13 18:12:23 EDT 2025
+Конфигурация: test_config_20250813_150502.json
+
+📋 КОНФИГУРАЦИЯ:
+==================
+Имя: PepeCoin
+Символ: HARVEST
+Покупка: 4.24 SOL
+Airdrop: 199.2 SOL
+Описание: Join the revolution! This token will change everything! 🔥
+Twitter: @DogeElon
+Telegram: https://t.me/Saitama
+Website: https://temporary.com/crypto
+Priority Fee Limit: 600000
+Priority Fee Price: 150000000
+Timeout: 50 сек
+
+📊 РЕЗУЛЬТАТЫ В БАЗЕ ДАННЫХ:
+=============================
+✅ Токен найден:
+   Имя: PepeCoin
+   Символ: HARVEST
+   Слот: 166
+   Создатель: 7a89eD6e9woiCDRqwcZfMxY9k52BtoX3GQ9ZTiJh9ihp
+   Gas: 124060
+
+📈 СТАТИСТИКА ТОРГОВЫХ ОПЕРАЦИЙ:
+=================================
+Всего операций: 1
+Покупки (buy): 1
+Продажи (sell): 0
+
+🔍 ПОСЛЕДНИЕ ТОРГОВЫЕ ОПЕРАЦИИ:
+=================================
+slot  direction  base_coin                                     base_coin_amount  quote_coin_amount
+----  ---------  --------------------------------------------  ----------------  -----------------
+199   buy        Dd9HJnATbV6e5zhA5wz9SgeeVRnyH4FNmU4h77N2hq3Q  132871495327102   4452000000       
+
+🔍 СРАВНЕНИЕ КОНФИГУРАЦИИ С РЕЗУЛЬТАТАМИ:
+===========================================
+✅ Имя токена совпадает: PepeCoin
+✅ Символ токена совпадает: HARVEST
+
+🎉 ПОЛНОЕ СОВПАДЕНИЕ! Токен создан корректно.
+
+📁 СОЗДАННЫЕ ФАЙЛЫ:
+===================
+Конфигурация: test_config_20250813_150502.json
+База данных: /Users/aleksandrzapevalin/MyProjects/pumpfun-rs/scripts/pumpfun.db
+CSV экспорт: trades_*.csv, mints_*.csv
+
+⏱️  ВРЕМЯ ВЫПОЛНЕНИЯ:
+=====================
+Проверка завершена: Wed Aug 13 18:12:23 EDT 2025
+
+=== КОНЕЦ ОТЧЕТА ===

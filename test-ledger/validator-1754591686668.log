@@ -1,0 +1,26 @@
+[0m[38;5;8m[[0m2025-08-07T18:34:46.669816000Z [0m[32mINFO [0m solana_test_validator[0m[38;5;8m][0m agave-validator 2.0.17 (src:7104d713; feat:607245837, client:Agave)
+[0m[38;5;8m[[0m2025-08-07T18:34:46.669920000Z [0m[32mINFO [0m solana_test_validator[0m[38;5;8m][0m Starting validator with: ArgsOs {
+        inner: [
+            "solana-test-validator",
+            "--geyser-plugin-config",
+            "/Users/aleksandrzapevalin/MyProjects/geyser_plugin_pumpfun/config/geyser.json",
+            "--reset",
+        ],
+    }
+[0m[38;5;8m[[0m2025-08-07T18:34:46.670160000Z [0m[33mWARN [0m solana_perf[0m[38;5;8m][0m CUDA is disabled
+[0m[38;5;8m[[0m2025-08-07T18:34:46.676679000Z [0m[32mINFO [0m solana_faucet::faucet[0m[38;5;8m][0m Faucet started. Listening on: 0.0.0.0:9900
+[0m[38;5;8m[[0m2025-08-07T18:34:46.676707000Z [0m[32mINFO [0m solana_faucet::faucet[0m[38;5;8m][0m Faucet account address: HSFiu9GLFsoAD3jz4azpbLWf5uCiWk1bsd19d82cVVuG
+[0m[38;5;8m[[0m2025-08-07T18:34:46.678345000Z [0m[32mINFO [0m agave_validator::admin_rpc_service[0m[38;5;8m][0m started admin rpc service!
+[0m[38;5;8m[[0m2025-08-07T18:34:46.685381000Z [0m[32mINFO [0m solana_ledger::blockstore[0m[38;5;8m][0m Maximum open file descriptors: 1048575
+[0m[38;5;8m[[0m2025-08-07T18:34:46.685638000Z [0m[32mINFO [0m solana_ledger::blockstore[0m[38;5;8m][0m Opening blockstore at "test-ledger/rocksdb"
+[0m[38;5;8m[[0m2025-08-07T18:34:46.686886000Z [0m[33mWARN [0m solana_ledger::blockstore_db[0m[38;5;8m][0m Unable to detect Rocks columns: Error { message: "IO error: No such file or directory: While opening a file for sequentially reading: test-ledger/rocksdb/CURRENT: No such file or directory" }
+[0m[38;5;8m[[0m2025-08-07T18:34:46.724892000Z [0m[32mINFO [0m solana_ledger::blockstore[0m[38;5;8m][0m Opening blockstore done; blockstore open took 39ms
+[0m[38;5;8m[[0m2025-08-07T18:34:46.732427000Z [0m[32mINFO [0m solana_metrics::metrics[0m[38;5;8m][0m metrics disabled: environment variable not found
+[0m[38;5;8m[[0m2025-08-07T18:34:46.732542000Z [0m[32mINFO [0m solana_metrics::metrics[0m[38;5;8m][0m datapoint: shred_insert_is_full slot=0i total_time_ms=1i last_index=31i num_repaired=0i num_recovered=0i
+[0m[38;5;8m[[0m2025-08-07T18:34:46.802719000Z [0m[32mINFO [0m solana_accounts_db::hardened_unpack[0m[38;5;8m][0m Extracting "test-ledger/genesis.tar.bz2"...
+[0m[38;5;8m[[0m2025-08-07T18:34:46.827744000Z [0m[32mINFO [0m solana_accounts_db::hardened_unpack[0m[38;5;8m][0m unpacked 1 entries total
+[0m[38;5;8m[[0m2025-08-07T18:34:46.827770000Z [0m[32mINFO [0m solana_accounts_db::hardened_unpack[0m[38;5;8m][0m Extracted "test-ledger/genesis.tar.bz2" in 24.845208ms
+[0m[38;5;8m[[0m2025-08-07T18:34:46.830683000Z [0m[33mWARN [0m solana_accounts_db::utils[0m[38;5;8m][0m Failed to delete contents of 'test-ledger/accounts': could not read dir: No such file or directory (os error 2)
+[0m[38;5;8m[[0m2025-08-07T18:34:46.831425000Z [0m[32mINFO [0m solana_core::validator[0m[38;5;8m][0m identity pubkey: Fpm4Y4QocHSnuVohVCkJ1oqiTh1iP6Njk3wAHRWH88UV
+[0m[38;5;8m[[0m2025-08-07T18:34:46.831438000Z [0m[32mINFO [0m solana_core::validator[0m[38;5;8m][0m vote account pubkey: CNuUFzCbHTK8qCoAYJRAzCMkGv44gYAvjQSkWrUbiE84
+[0m[38;5;8m[[0m2025-08-07T18:34:46.832292000Z [0m[32mINFO [0m solana_geyser_plugin_manager::geyser_plugin_service[0m[38;5;8m][0m Starting GeyserPluginService from config files: ["/Users/aleksandrzapevalin/MyProjects/geyser_plugin_pumpfun/config/geyser.json"]

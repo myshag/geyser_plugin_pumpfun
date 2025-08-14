@@ -1,0 +1,10 @@
+{
+  "libpath": "/Users/aleksandrzapevalin/MyProjects/geyser_plugin_pumpfun/target/release/libgeyser_plugin_pumpfun.dylib",
+  "log_path": "/Users/aleksandrzapevalin/MyProjects/pumpfun-rs/scripts/pumpfun-plugin.log",
+  "trades_csv_path": "/Users/aleksandrzapevalin/MyProjects/pumpfun-rs/scripts/trades.csv",
+  "mints_csv_path": "/Users/aleksandrzapevalin/MyProjects/pumpfun-rs/scripts/mints.csv",
+  "max_slots_after_mint": 50,
+  "transaction_selector": {
+    "mentions": ["*"]
+    }
+}

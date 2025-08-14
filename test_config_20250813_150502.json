@@ -1,0 +1,16 @@
+{
+  "rpc_url": "http://localhost:8899",
+  "airdrop_amount_sol": 199.2,
+  "token_metadata": {
+    "name": "PepeCoin",
+    "symbol": "HARVEST",
+    "description": "Join the revolution! This token will change everything! 🔥",
+    "file": "./image.png",
+    "twitter": "@DogeElon",
+    "telegram": "https://t.me/Saitama",
+    "website": "https://temporary.com/crypto"
+  },
+  "priority_fee": {"unit_limit": 600000, "unit_price": 150000000},
+  "buy_amount_sol": 4.24,
+  "wait_timeout_seconds": 50
+}

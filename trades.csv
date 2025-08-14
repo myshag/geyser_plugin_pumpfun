@@ -1,0 +1,4 @@
+slot,block_time,tx_idx,signing_wallet,direction,base_coin,base_coin_amount,quote_coin_amount,virtual_token_balance_after,virtual_sol_balance_after
+35,0,1,JABBwJFqngmZvyucQH4DPbB8HM7PRofwphxVF4wssjmC,create,GDontFAYSVpXN9Wrk3yZS1tf9q7WBukbj7nGTpEPgDHs,0,0,0,0
+68,0,1,JABBwJFqngmZvyucQH4DPbB8HM7PRofwphxVF4wssjmC,buy,BWh6kBjrLYnV4TSfNXgYG8rCsKL5pseAnL1sRAH5zkyt,34612903225806,1050000000,0,0
+100,0,1,JABBwJFqngmZvyucQH4DPbB8HM7PRofwphxVF4wssjmC,sell,BWh6kBjrLYnV4TSfNXgYG8rCsKL5pseAnL1sRAH5zkyt,34612903225806,940975000,0,0
