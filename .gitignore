@@ -1,1 +1,70 @@
-/target
+# Rust
+/target/
+**/*.rs.bk
+Cargo.lock
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+logs/
+pumpfun-plugin.log
+
+# CSV files (output data)
+*.csv
+trades.csv
+mints.csv
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+pumpfun.db
+
+# Test data
+test-ledger/
+test_config_*.json
+trades_*.csv
+verification_report_*.txt
+
+# Config backups
+*.bak
+*.backup
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+tmp/
+
+# Build artifacts
+*.dylib
+*.so
+*.dll
+*.exe
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Coverage
+coverage/
+*.profraw
+
+# Documentation
+docs/_build/
